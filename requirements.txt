@@ -1,7 +1,7 @@
 # Runtime dependencies for the API (also used by the Docker image)
 fastapi==0.163.1
 uvicorn[standard]==0.54.0
-pydantic==2.14.3
+pydantic==2.14.4
 scikit-learn==1.9.1
 numpy==2.5.5
 scipy==1.18.1
