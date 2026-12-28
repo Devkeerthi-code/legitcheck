@@ -11,6 +11,8 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # The saved model was trained with this version; retrain before upgrading.
+      - dependency-name: scikit-learn
 
   - package-ecosystem: npm
     directory: /web
