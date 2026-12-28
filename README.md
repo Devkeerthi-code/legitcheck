@@ -5,7 +5,7 @@ warning signs, such as registration fees, Telegram-only HR, Gmail "recruiters" a
 requests. It shows the exact phrase behind each one and leaves the decision to you.
 
 **Live demo:** [devkeerthi-code.github.io/legitcheck](https://devkeerthi-code.github.io/legitcheck/) (checks need the API below to be deployed) ·
-**API docs:** TODO: add `https://<your-api>/docs` ·
+**API docs:** at `/docs` when you [run the API locally](#how-to-run-locally) ·
 **Model card:** [MODEL_CARD.md](MODEL_CARD.md) · **Evaluation:** [reports/evaluation.md](reports/evaluation.md)
 
 ## Who is this for and what problem does it solve?
