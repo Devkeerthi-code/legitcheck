@@ -4,15 +4,42 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    groups:
+      pip:
+        patterns: ["*"]
+    # Major versions need code changes, so they are done by hand. Security fixes still come through.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
   - package-ecosystem: npm
     directory: /web
     schedule:
       interval: monthly
+    groups:
+      npm:
+        patterns: ["*"]
+    # Major versions need code changes, so they are done by hand. Security fixes still come through.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
+
   - package-ecosystem: docker
     directory: /
     schedule:
       interval: monthly
+    groups:
+      docker:
+        patterns: ["*"]
+    # Stay on Python 3.12, the version the tests run on.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
